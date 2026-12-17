@@ -55,7 +55,7 @@ scan continues with the rest.
 ### 1. Get the code
 
 ```bash
-git clone <your-repo-url> vertex
+git clone https://github.com/BlackoutCoder-69/VERTEX.git vertex
 cd vertex
 chmod +x vertex.py
 ```
