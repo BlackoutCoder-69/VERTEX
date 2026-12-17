@@ -1,0 +1,10 @@
+# Optional Python dependencies for VERTEX
+# Form login:
+requests>=2.28
+beautifulsoup4>=4.11
+# Browser login (JS/SPA, CAPTCHA, Cloudflare):
+selenium>=4.10
+
+# External security tools are installed separately (see README.md / USERGUIDE.md):
+# nmap, nikto, whatweb, wafw00f, naabu, httpx, nuclei, sslyze, feroxbuster,
+# dalfox, sqlmap, semgrep, bandit, gitleaks, osv-scanner, pip-audit, eslint
